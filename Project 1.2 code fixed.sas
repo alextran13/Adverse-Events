@@ -93,7 +93,7 @@ length druga drugb $100.;
 
 if a=. then druga='	0';
 else if a=&N1 then druga=put(a,3.)||" (100%)";
-else druga=put(a,3.)||" ("||put(a/&N2*100,4.1)||")";
+else druga=put(a,3.)||" ("||put(a/&N1*100,4.1)||")";
 
 if b=. then drugb='	0';
 else if b=&N2 then drugb=put(b,3.)||" (100%)";
